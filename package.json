@@ -30,7 +30,7 @@
     "zod": "4.6.6"
   },
   "overrides": {
-    "postcss": "8.5.18"
+    "postcss": "8.5.26"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.0",
@@ -42,6 +42,6 @@
     "tailwindcss": "4.3.0",
     "tsx": "4.22.4",
     "typescript": "6.0.3",
-    "vitest": "4.1.5"
+    "vitest": "4.1.12"
   }
 }
